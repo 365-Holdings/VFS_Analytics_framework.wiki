@@ -173,6 +173,6 @@
 ***
 
 Primary Knowledge Sources:
-1. Ex
-2. Ex
-3. Ex 
+1. Chris@365-Holdings
+2. Kelcey@365-Holdings
+3. Derek@365-Holdings
